@@ -79,6 +79,10 @@ Last check: 2026-12-26.
 
 Open an issue with a link to the official page.
 
+## See also
+
+[City break prices](https://github.com/mimzyflow/city-break-prices): transit tickets and main sights in 70 cities, same rules.
+
 ## Licence
 
 [Creative Commons Attribution 4.0](LICENSE). You may reuse the data, including commercially, if you credit **CEMAtlas** with a link to https://cematlas.com/tools/airport-fares.
